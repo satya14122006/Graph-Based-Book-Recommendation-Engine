@@ -32,9 +32,3 @@ python book\_recommendation\_system.py
 
 ```
 
-
-
-\## License
-
-MIT
-
